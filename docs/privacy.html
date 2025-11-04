@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy – ShortsAutomated</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; line-height: 1.7; padding: 2rem; max-width: 820px; margin: auto; color: #1f2937; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; }
+    h2 { margin-top: 2rem; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .note { background: #f1f5f9; border: 1px solid #e2e8f0; padding: 1rem; border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="note"><strong>Summary:</strong> ShortsAutomated is a private, single-user tool. It only accesses data explicitly authorized by the owner through Google OAuth for YouTube API operations. No data is shared or sold.</p>
+
+  <h2>Who we are</h2>
+  <p><strong>Owner/Operator:</strong> ShortsAutomated (<a href="mailto:jewellerylabsg@gmail.com">jewellerylabsg@gmail.com</a>)</p>
+
+  <h2>Data accessed</h2>
+  <ul>
+    <li>OAuth tokens issued by Google for authorized access to YouTube Data API v3.</li>
+    <li>YouTube channel resources owned by the authenticated account, such as videos, thumbnails, live streams, and comments.</li>
+  </ul>
+
+  <h2>How the data is used</h2>
+  <ul>
+    <li>Upload videos and thumbnails to the owner’s YouTube channel.</li>
+    <li>Schedule or manage live streams.</li>
+    <li>Fetch and post comments on the owner’s behalf.</li>
+  </ul>
+
+  <h2>Data sharing</h2>
+  <p>No personal data is sold, shared, or transmitted to any third-party service other than Google’s APIs required for YouTube operations.</p>
+
+  <h2>Storage and retention</h2>
+  <ul>
+    <li>Credentials (OAuth tokens) are stored securely in local files on the owner’s system (e.g., encrypted pickle file or restricted folder).</li>
+    <li>No YouTube data is stored beyond what is needed to execute uploads or manage comments.</li>
+    <li>Access can be revoked anytime via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account → Security → Third-party access</a>.</li>
+  </ul>
+
+  <h2>Security</h2>
+  <ul>
+    <li>All communication occurs over HTTPS via Google’s API endpoints.</li>
+    <li>Tokens and API keys are never embedded in public code.</li>
+  </ul>
+
+  <h2>User control</h2>
+  <p>This tool is operated solely by its owner. The owner may revoke Google OAuth access or delete stored credentials at any time.</p>
+
+  <h2>Children’s data</h2>
+  <p>ShortsAutomated is not directed to children and does not knowingly collect data from anyone under 13.</p>
+
+  <h2>Contact</h2>
+  <p>For any privacy-related questions, please contact <a href="mailto:jewellerylabsg@gmail.com">jewellerylabsg@gmail.com</a>.</p>
+
+  <h2>Last updated</h2>
+  <p><time id="lu"></time></p>
+
+  <script>
+    document.getElementById('lu').textContent = new Date().toISOString().slice(0, 10);
+  </script>
+</body>
+</html>
